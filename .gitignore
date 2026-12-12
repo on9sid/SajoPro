@@ -10,3 +10,7 @@ node_modules/
 next-env.d.ts
 *.tsbuildinfo
 test-results/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
