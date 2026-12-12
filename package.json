@@ -1,0 +1,30 @@
+{
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@neon/config": "^1.14.20",
+    "@neon/env": "^2.1.23",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "lucide-react": "^1.91.0",
+    "next": "^16.5.1",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "prettier": "^3.10.2"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "test": "playwright test --workers=2 --fully-parallel",
+    "lint": "eslint src tests",
+    "typecheck": "next typegen && tsc --noEmit"
+  }
+}
